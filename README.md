@@ -1,6 +1,6 @@
-# Hi, I'm Umair 👋
+![Umair Raizan: building backend systems, data pipelines and AI agents](banner.svg)
 
-Software engineer and data analyst in Dubai, building backend systems, data pipelines and AI agents.
+Hi, I'm Umair 👋 I'm a software engineer in Dubai.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/umair-raizan-32196223b)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:umairraizan21@gmail.com)
