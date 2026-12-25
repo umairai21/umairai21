@@ -1,6 +1,6 @@
 ![Umair Raizan: building backend systems, data pipelines and AI agents](banner.svg)
 
-Hi, I'm Umair 👋 I'm a software engineer in Dubai.
+Hi, I'm Umair 👋 I build things with software, data and AI in Dubai.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/umair-raizan-32196223b)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:umairraizan21@gmail.com)
@@ -8,10 +8,15 @@ Hi, I'm Umair 👋 I'm a software engineer in Dubai.
 
 ### About me
 
-- 🎓 MSc in AI and Data Science at Middlesex University Dubai
-- 📘 First Class Honours in Software Engineering, Staffordshire University (APIIT Sri Lanka)
-- 🔭 Currently building with generative AI, voice agents and browser automation
-- 🏏 Former vice-captain of the Trinity College cricket team
+```python
+umair = {
+    "role":      "MSc AI & Data Science student",
+    "location":  "Dubai, UAE",
+    "education": "BEng Software Engineering, First Class Honours",
+    "focus":     ["Backend systems", "Data", "AI agents"],
+    "interests": ["Hackathons", "Financial markets", "Watches"],
+}
+```
 
 ### Tech and tools
 
@@ -31,11 +36,13 @@ Hi, I'm Umair 👋 I'm a software engineer in Dubai.
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 
-### What I work on
+### 📚 What I'm working on
 
 | Area | Focus |
 |---|---|
-| **Backend** | Double-entry ledgers, idempotent webhooks and event-driven services in Python and Go |
-| **Data** | Automated ETL pipelines, SQL analysis, Streamlit and Power BI dashboards |
-| **AI** | Voice agents, SQL agents and self-healing browser automation |
-| **Geospatial** | Satellite heat mapping with Landsat and Google Earth Engine |
+| **AI Agents & Automation** | Voice agents, SQL agents and self-healing browser automation with LangChain, ElevenLabs & Playwright |
+| **Backend & Fintech** | Double-entry ledgers, idempotent webhooks and event-driven services in Python & Go |
+| **Data & Analytics** | Automated ETL pipelines, SQL analysis, Streamlit & Power BI dashboards |
+| **Machine Learning & Vision** | Pix2Pix GANs, X-ray image recognition and continual learning for object detection (YOLO) |
+| **Geospatial** | Satellite heat mapping of Dubai with Landsat & Google Earth Engine |
+| **Cloud & Deployment** | Shipping to Vercel, Render & Streamlit Cloud with Docker & GitHub Actions; learning AWS |
