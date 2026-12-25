@@ -1,22 +1,15 @@
 ![Umair Raizan: building backend systems, data pipelines and AI agents](banner.svg)
 
-Hi, I'm Umair 👋 I build things with software, data and AI in Dubai.
+### Hello! 👋
+
+My name is Umair and I'm an MSc AI and Data Science student at Middlesex University Dubai.
+
+- 🔭 I'm currently working on AI agents, backend systems and data projects using Python and Go.
+- 🌱 I'm learning AWS and researching continual learning for computer vision.
+- 📫 You can reach me at: [umairraizan21@gmail.com](mailto:umairraizan21@gmail.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/umair-raizan-32196223b)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:umairraizan21@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-444444?style=flat-square)](https://umairai21.github.io/)
-
-### About me
-
-```python
-umair = {
-    "role":      "MSc AI & Data Science student",
-    "location":  "Dubai, UAE",
-    "education": "BEng Software Engineering, First Class Honours",
-    "focus":     ["Backend systems", "Data", "AI agents"],
-    "interests": ["Hackathons", "Financial markets", "Watches"],
-}
-```
 
 ### Tech and tools
 
@@ -36,7 +29,7 @@ umair = {
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 
-### 📚 What I'm working on
+### Things I build
 
 | Area | Focus |
 |---|---|
